@@ -86,4 +86,3 @@ It also logs results in a CSV file for record keeping.
 - Python 3 installed
 - Internet connection
 
-### Install Dependency
